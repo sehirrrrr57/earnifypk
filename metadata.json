@@ -1,0 +1,6 @@
+{
+  "name": "Earnify PK",
+  "description": "A professional high-yield investment and rewards platform with secure authentication, user dashboard, admin dashboard, wallet ledger, daily check-in rewards, and transaction tracking in PKR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
